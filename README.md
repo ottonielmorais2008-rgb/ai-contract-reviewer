@@ -1,6 +1,6 @@
 # AI Contract Reviewer
 
-**Live demo:** https://ai-contract-reviewer.vercel.app
+**Live demo:** https://ai-contract-reviewer-ruby.vercel.app
 
 Paste a contract and get structured risk findings. Each finding quotes the clause, names a category, rates the risk, explains the issue in plain language and offers a suggested edit, shown as a diff. This is an educational demo, not legal advice.
 
